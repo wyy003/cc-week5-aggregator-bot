@@ -1,0 +1,54 @@
+============================================================
+每日聚合报告
+============================================================
+生成时间: 2026-04-24T20:10:33.346451
+数据源总数: 1
+成功: 1 | 失败: 0
+
+------------------------------------------------------------
+数据源: Hacker News
+------------------------------------------------------------
+状态: ✓ 成功
+数据条数: 10
+
+1. UK Biobank leak: Health details of 500 000 people are offered for sale
+   分数: 48 | 作者: dberhane
+   链接: https://www.bmj.com/content/393/bmj.s781
+
+2. S. Korea police arrest man over AI image of runaway wolf that misled authorities
+   分数: 112 | 作者: giuliomagnifico
+   链接: https://www.bbc.com/news/articles/c4gx1n0dl9no
+
+3. How to be anti-social – a guide to incoherent and isolating social experiences
+   分数: 37 | 作者: calcifer
+   链接: https://nate.leaflet.pub/3mk4xkaxobc2p
+
+4. Spinel: Ruby AOT Native Compiler
+   分数: 88 | 作者: dluan
+   链接: https://github.com/matz/spinel
+
+5. DeepSeek v4
+   分数: 1130 | 作者: impact_sy
+   链接: https://api-docs.deepseek.com/
+
+6. nowhere: an entire website encoded in a URL
+   分数: 42 | 作者: bpierre
+   链接: https://hostednowhere.com/
+
+7. Mounting tar archives as a filesystem in WebAssembly
+   分数: 16 | 作者: datajeroen
+   链接: https://jeroen.github.io/notes/webassembly-tar/
+
+8. Show HN: How LLMs Work – Interactive visual guide based on Karpathy's lecture
+   分数: 95 | 作者: ynarwal__
+   链接: https://ynarwal.github.io/how-llms-work/
+
+9. Why I Write (1946)
+   分数: 190 | 作者: RyanShook
+   链接: https://www.orwellfoundation.com/the-orwell-foundation/orwell/essays-and-other-works/why-i-write/
+
+10. Hear your agent suffer through your code
+   分数: 13 | 作者: AndrewVos
+   链接: https://github.com/AndrewVos/endless-toil
+
+============================================================
