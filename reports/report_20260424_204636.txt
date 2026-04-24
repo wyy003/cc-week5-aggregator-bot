@@ -1,0 +1,100 @@
+============================================================
+每日聚合报告
+============================================================
+生成时间: 2026-04-24T20:46:22.790783
+数据源总数: 2
+成功: 2 | 失败: 0
+
+------------------------------------------------------------
+数据源: Hacker News
+------------------------------------------------------------
+状态: ✓ 成功
+数据条数: 10
+
+1. UK Biobank leak: Health details of 500 000 people are offered for sale
+   分数: 85 | 作者: dberhane
+   链接: https://www.bmj.com/content/393/bmj.s781
+
+2. S. Korea police arrest man over AI image of runaway wolf that misled authorities
+   分数: 129 | 作者: giuliomagnifico
+   链接: https://www.bbc.com/news/articles/c4gx1n0dl9no
+
+3. How to be anti-social – a guide to incoherent and isolating social experiences
+   分数: 69 | 作者: calcifer
+   链接: https://nate.leaflet.pub/3mk4xkaxobc2p
+
+4. Spinel: Ruby AOT Native Compiler
+   分数: 110 | 作者: dluan
+   链接: https://github.com/matz/spinel
+
+5. DeepSeek v4
+   分数: 1185 | 作者: impact_sy
+   链接: https://api-docs.deepseek.com/
+
+6. Mounting tar archives as a filesystem in WebAssembly
+   分数: 24 | 作者: datajeroen
+   链接: https://jeroen.github.io/notes/webassembly-tar/
+
+7. Show HN: How LLMs Work – Interactive visual guide based on Karpathy's lecture
+   分数: 106 | 作者: ynarwal__
+   链接: https://ynarwal.github.io/how-llms-work/
+
+8. The operating cost of adult and gambling startups
+   分数: 4 | 作者: theorchid
+   链接: https://orchidfiles.com/stigma-is-a-tax-on-every-operational-decision/
+
+9. Why I Write (1946)
+   分数: 195 | 作者: RyanShook
+   链接: https://www.orwellfoundation.com/the-orwell-foundation/orwell/essays-and-other-works/why-i-write/
+
+10. An update on recent Claude Code quality reports
+   分数: 780 | 作者: mfiguiere
+   链接: https://www.anthropic.com/engineering/april-23-postmortem
+
+------------------------------------------------------------
+数据源: GitHub Trending
+------------------------------------------------------------
+状态: ✓ 成功
+数据条数: 10
+
+1. codecrafters-io/build-your-own-x
+   Master programming by recreating your favorite technologies from scratch.
+   ⭐ 494095 | 链接: https://github.com/codecrafters-io/build-your-own-x
+
+2. sindresorhus/awesome
+   😎 Awesome lists about all kinds of interesting topics
+   ⭐ 458515 | 链接: https://github.com/sindresorhus/awesome
+
+3. freeCodeCamp/freeCodeCamp
+   freeCodeCamp.org's open-source codebase and curriculum. Learn math, programming, and computer science for free.
+   ⭐ 443482 | 链接: https://github.com/freeCodeCamp/freeCodeCamp
+
+4. public-apis/public-apis
+   A collective list of free APIs
+   ⭐ 426187 | 链接: https://github.com/public-apis/public-apis
+
+5. EbookFoundation/free-programming-books
+   :books: Freely available programming books
+   ⭐ 385970 | 链接: https://github.com/EbookFoundation/free-programming-books
+
+6. openclaw/openclaw
+   Your own personal AI assistant. Any OS. Any Platform. The lobster way. 🦞 
+   ⭐ 363255 | 链接: https://github.com/openclaw/openclaw
+
+7. kamranahmedse/developer-roadmap
+   Interactive roadmaps, guides and other educational content to help developers grow in their careers.
+   ⭐ 353514 | 链接: https://github.com/kamranahmedse/developer-roadmap
+
+8. donnemartin/system-design-primer
+   Learn how to design large-scale systems. Prep for the system design interview.  Includes Anki flashcards.
+   ⭐ 343938 | 链接: https://github.com/donnemartin/system-design-primer
+
+9. jwasham/coding-interview-university
+   A complete computer science study plan to become a software engineer.
+   ⭐ 342318 | 链接: https://github.com/jwasham/coding-interview-university
+
+10. vinta/awesome-python
+   An opinionated list of Python frameworks, libraries, tools, and resources
+   ⭐ 294151 | 链接: https://github.com/vinta/awesome-python
+
+============================================================

@@ -6,6 +6,11 @@ from typing import Dict, List
 import config
 from sources.hackernews import HackerNewsSource
 from sources.github import GitHubSource
+from sources.rss import RSSSource
+from utils.logger import setup_logger
+
+# 初始化日志
+logger = setup_logger('aggregator', config.LOG_FILE, config.LOG_LEVEL)
 
 
 class Aggregator:
@@ -14,6 +19,7 @@ class Aggregator:
     def __init__(self):
         self.sources = []
         self._init_sources()
+        logger.info(f"初始化聚合器，共 {len(self.sources)} 个数据源")
 
     def _init_sources(self):
         """初始化数据源"""
@@ -22,12 +28,21 @@ class Aggregator:
             self.sources.append(
                 HackerNewsSource(config.SOURCES['hackernews'])
             )
+            logger.info("已启用数据源: Hacker News")
 
         # GitHub
         if config.SOURCES['github']['enabled']:
             self.sources.append(
                 GitHubSource(config.SOURCES['github'])
             )
+            logger.info("已启用数据源: GitHub Trending")
+
+        # RSS
+        if config.SOURCES['rss']['enabled']:
+            self.sources.append(
+                RSSSource(config.SOURCES['rss'])
+            )
+            logger.info("已启用数据源: RSS Feed")
 
     def fetch_all(self) -> Dict[str, any]:
         """
@@ -46,9 +61,11 @@ class Aggregator:
             }
         }
 
+        logger.info("开始抓取所有数据源")
+
         for source in self.sources:
             source_name = source.get_name()
-            print(f"\n正在抓取: {source_name}...")
+            logger.info(f"正在抓取: {source_name}")
 
             try:
                 data = source.fetch()
@@ -59,14 +76,14 @@ class Aggregator:
                         'data': data
                     }
                     results['summary']['success'] += 1
-                    print(f"✓ {source_name}: 成功抓取 {len(data)} 条")
+                    logger.info(f"✓ {source_name}: 成功抓取 {len(data)} 条数据")
                 else:
                     results['sources'][source_name] = {
                         'status': 'failed',
                         'error': 'No data returned'
                     }
                     results['summary']['failed'] += 1
-                    print(f"✗ {source_name}: 抓取失败")
+                    logger.warning(f"✗ {source_name}: 未返回数据")
 
             except Exception as e:
                 results['sources'][source_name] = {
@@ -74,8 +91,9 @@ class Aggregator:
                     'error': str(e)
                 }
                 results['summary']['failed'] += 1
-                print(f"✗ {source_name}: 发生错误 - {e}")
+                logger.error(f"✗ {source_name}: 发生错误 - {e}")
 
+        logger.info(f"抓取完成: 成功 {results['summary']['success']}/{results['summary']['total']}")
         return results
 
     def generate_report(self, results: Dict) -> str:
@@ -133,7 +151,9 @@ class Aggregator:
 
 def main():
     """主函数"""
-    print("启动聚合机器人...")
+    logger.info("=" * 60)
+    logger.info("启动聚合机器人")
+    logger.info("=" * 60)
 
     aggregator = Aggregator()
     results = aggregator.fetch_all()
@@ -152,6 +172,7 @@ def main():
     report_file = f"{config.REPORT_DIR}/report_{timestamp}.txt"
     with open(report_file, 'w', encoding='utf-8') as f:
         f.write(report)
+    logger.info(f"报告已保存: {report_file}")
     print(f"\n报告已保存: {report_file}")
 
 

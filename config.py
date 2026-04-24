@@ -19,6 +19,11 @@ SOURCES = {
             'order': 'desc',
             'per_page': 10
         }
+    },
+    'rss': {
+        'enabled': True,
+        'url': 'https://hnrss.org/frontpage',  # Hacker News RSS
+        'max_items': 10
     }
 }
 
