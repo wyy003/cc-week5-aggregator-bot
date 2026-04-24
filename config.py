@@ -41,3 +41,8 @@ LOG_FILE = 'logs/aggregator.log'
 # 报告配置
 REPORT_DIR = 'reports'
 REPORT_FORMAT = 'txt'  # 可选: txt, json, html
+
+# 调度配置
+SCHEDULE_ENABLED = True
+SCHEDULE_INTERVAL_MINUTES = 60  # 每 60 分钟抓取一次
+SCHEDULE_RUN_ON_START = True  # 启动时立即执行一次

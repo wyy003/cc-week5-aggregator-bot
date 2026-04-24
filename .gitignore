@@ -21,3 +21,6 @@ logs/*.log
 
 # Reports (可选：如果不想提交报告文件)
 # reports/*.txt
+
+# Docker
+.dockerignore

@@ -3,6 +3,7 @@
 """
 from datetime import datetime
 from typing import Dict, List
+import argparse
 import config
 from sources.hackernews import HackerNewsSource
 from sources.github import GitHubSource
@@ -151,8 +152,21 @@ class Aggregator:
 
 def main():
     """主函数"""
+    parser = argparse.ArgumentParser(description='多源聚合机器人')
+    parser.add_argument('--schedule', action='store_true', help='启动定时调度模式')
+    parser.add_argument('--once', action='store_true', help='执行一次抓取（默认）')
+    args = parser.parse_args()
+
+    # 定时调度模式
+    if args.schedule:
+        from scheduler import Scheduler
+        scheduler = Scheduler()
+        scheduler.start()
+        return
+
+    # 单次执行模式（默认）
     logger.info("=" * 60)
-    logger.info("启动聚合机器人")
+    logger.info("启动聚合机器人（单次执行）")
     logger.info("=" * 60)
 
     aggregator = Aggregator()

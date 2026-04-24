@@ -1,0 +1,13 @@
+version: '3.8'
+
+services:
+  aggregator:
+    build: .
+    container_name: aggregator-bot
+    restart: unless-stopped
+    volumes:
+      - ./logs:/app/logs
+      - ./reports:/app/reports
+    environment:
+      - TZ=Asia/Shanghai
+    command: python aggregator.py --schedule
