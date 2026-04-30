@@ -1,96 +1,49 @@
-# 多源聚合机器人
+# 多源内容聚合机器人
 
-Week 5 项目：自动化数据聚合系统
+## 这个机器人帮你做什么
 
-## 功能特性
+收集你需要的网站内容，省得你每天在多个网站上翻找最新内容。
 
-- 🔄 多数据源支持（Hacker News、GitHub Trending、RSS Feed）
-- 📝 完整日志系统（控制台 + 文件）
-- 🔁 容错和重试机制（最多 3 次，延迟 2 秒）
-- ⏰ 定时任务调度（每日定时或间隔执行）
-- 🐳 Docker 容器化部署
+## 怎么用
 
-## 快速开始
+1. 把网站地址给机器人
+2. 配置环境（需要技术支持）
+3. 运行工具
+4. 每天早上9:00自动收集
+5. 查看文档里的内容清单
 
-### 本地运行
+## 机器人解决什么业务问题
 
-```bash
-# 安装依赖
-python3 -m venv venv
-source venv/bin/activate
-pip install -r requirements.txt
+如果你每天需要关注多个科技网站、开源项目榜单、行业博客的最新动态，手动逐个打开网站很费时间。这个机器人帮你自动收集，每天早上给你一份整理好的清单。
 
-# 单次执行
-python aggregator.py --once
+## 用户能感受到什么
 
-# 定时调度（每天 09:00）
-python aggregator.py --schedule
-```
+- 每天早上9点，自动收到一份内容清单
+- 清单里包含30条最新内容（来自你指定的网站）
+- 每条内容带标题和链接，方便快速浏览
+- 不用再手动打开多个网站逐个查看
 
-### Docker 运行
+## 内容来源
 
-```bash
-# 构建镜像
-docker build -t aggregator-bot .
+机器人支持从以下类型的网站收集内容：
+- 科技新闻网站（如 Hacker News）
+- 开源项目榜单（如 GitHub Trending）
+- 行业博客（支持 RSS 订阅的网站）
 
-# 运行容器（定时调度模式）
-docker-compose up -d
+## 失败时用户怎么发现
 
-# 查看日志
-docker-compose logs -f
+- 如果机器人运行失败，会在日志文件里记录错误信息
+- 如果某个网站访问不了，机器人会跳过该网站，继续收集其他网站的内容
+- 如果当天没有生成报告文件，说明机器人没有正常运行
 
-# 停止容器
-docker-compose down
-```
+## 我担心什么
 
-## 配置说明
+用户不知道怎么改配置文件，需要技术支持。如果某个网站崩溃了，机器人会报错，用户不知道怎么处理。
 
-编辑 `config.py` 修改配置：
+## 作者
 
-- `SCHEDULE_ENABLED`: 是否启用定时调度
-- `SCHEDULE_TIME`: 每日执行时间（格式：HH:MM）
-- `SCHEDULE_INTERVAL`: 间隔执行（分钟）
-- `RETRY_MAX_ATTEMPTS`: 最大重试次数
-- `RETRY_DELAY`: 重试延迟（秒）
+Wyy
 
-## 项目结构
+## 项目时间
 
-```
-cc-week5-aggregator-bot/
-├── aggregator.py          # 主程序
-├── config.py              # 配置文件
-├── scheduler.py           # 调度器
-├── sources/               # 数据源模块
-│   ├── hackernews.py
-│   ├── github.py
-│   └── rss.py
-├── utils/                 # 工具模块
-│   ├── logger.py          # 日志系统
-│   └── retry.py           # 重试装饰器
-├── logs/                  # 日志目录
-├── reports/               # 报告目录
-├── Dockerfile             # Docker 配置
-├── docker-compose.yml     # Docker Compose 配置
-└── requirements.txt       # 依赖包
-```
-
-## 输出示例
-
-每次执行生成报告文件：`reports/report_YYYYMMDD_HHMMSS.txt`
-
-```
-聚合报告
-生成时间: 2026-04-24 21:06:34
-
-=== Hacker News (10 条) ===
-1. 示例标题
-   https://example.com
-
-=== GitHub Trending (10 条) ===
-1. user/repo - 描述
-   https://github.com/user/repo
-
-=== RSS Feed (10 条) ===
-1. 文章标题
-   https://example.com/article
-```
+2026-04-24
